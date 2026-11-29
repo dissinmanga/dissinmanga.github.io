@@ -383,12 +383,12 @@
       "score": 0.7746
     },
     {
-      "file": "post/261103_i_guarantee_that_im_not_a_mistake.md",
-      "score": 0.7687
+      "file": "post/261129_a_little_bit_of_oxygen_is_all_we_need/index.md",
+      "score": 0.773
     },
     {
-      "file": "post/261128_impatient.md",
-      "score": 0.7604
+      "file": "post/261103_i_guarantee_that_im_not_a_mistake.md",
+      "score": 0.7687
     }
   ],
   "post/261111_everything_is_an_object.md": [
@@ -1209,12 +1209,12 @@
       "score": 0.7791
     },
     {
-      "file": "post/261028_love_is_overrated.md",
-      "score": 0.7713
+      "file": "post/261129_a_little_bit_of_oxygen_is_all_we_need/index.md",
+      "score": 0.7715
     },
     {
-      "file": "post/261010_aint_no_ideas_for_slug.md",
-      "score": 0.7693
+      "file": "post/261028_love_is_overrated.md",
+      "score": 0.7713
     }
   ],
   "post/260924_cant_help_hating_fml.md": [
@@ -1327,6 +1327,20 @@
     {
       "file": "post/261021_been_on_it.md",
       "score": 0.8
+    }
+  ],
+  "post/261129_a_little_bit_of_oxygen_is_all_we_need/index.md": [
+    {
+      "file": "post/261101_impatient.md",
+      "score": 0.8248
+    },
+    {
+      "file": "post/261103_i_guarantee_that_im_not_a_mistake.md",
+      "score": 0.8226
+    },
+    {
+      "file": "post/261128_impatient.md",
+      "score": 0.819
     }
   ]
 }
