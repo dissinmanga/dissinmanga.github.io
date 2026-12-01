@@ -17,9 +17,9 @@
             const graphDiv = document.getElementById('blog-galaxy');
             Plotly.newPlot(graphDiv, traces, layout, { responsive: true });
             
-            graphDiv.on('plotly_click', data => {
-                console.log(data.points);
-                window.open("https://dissinmanga.github.io/"+data.points[0].text.slice(0,-3), '_blank');
-            });
+            // graphDiv.on('plotly_click', data => {
+            //     console.log(data.points);
+            //     window.open("https://dissinmanga.github.io/"+data.points[0].text.slice(0,-3), '_blank');
+            // });
         });
 </script>
