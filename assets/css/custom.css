@@ -1,0 +1,7 @@
+html {
+  text-autospace: normal;
+}
+
+pre {
+  text-autospace: no-autospace;
+}
