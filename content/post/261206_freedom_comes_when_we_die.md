@@ -1,6 +1,6 @@
 ---
 date: 2026-12-06T21:14:27+08:00
-draft: true
+draft: false
 title: 生前葬 ②
 description: " "
 summary: " "
