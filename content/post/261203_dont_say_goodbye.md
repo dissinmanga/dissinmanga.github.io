@@ -2,7 +2,7 @@
 date: 2026-12-03T03:25:12+08:00
 draft: false
 title: 阿格迪烏
-description: " "
+description: 不管是zeal還是阿格迪烏，都是早該闔上的書本。
 summary: " "
 ---
 以前還想寫RPG遊戲時，不知怎的，一直很希望自己用上這首[配樂](https://presenceofmusic.sakura.ne.jp/horror_suspence_general_purpose/certain_morning.html)。那給我某種黑夜過去，黎明終將來臨的vibe。
