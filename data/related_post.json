@@ -331,8 +331,8 @@
       "score": 0.8172
     },
     {
-      "file": "post/261009_complex_conclusion.md",
-      "score": 0.799
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.8073
     }
   ],
   "post/261012_add_fortune_function.md": [
@@ -439,12 +439,12 @@
       "score": 0.7803
     },
     {
-      "file": "post/261011_balance.md",
-      "score": 0.749
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.7636
     },
     {
-      "file": "post/261128_impatient.md",
-      "score": 0.7489
+      "file": "post/261011_balance.md",
+      "score": 0.749
     }
   ],
   "post/260908_horizon.md": [
@@ -733,12 +733,12 @@
       "score": 0.8039
     },
     {
-      "file": "post/261011_untitled_pt_4.md",
-      "score": 0.7863
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.7987
     },
     {
-      "file": "post/261019_squeezing.md",
-      "score": 0.7846
+      "file": "post/261011_untitled_pt_4.md",
+      "score": 0.7863
     }
   ],
   "post/260916_move_to_hugo.md": [
@@ -891,8 +891,8 @@
       "score": 0.8203
     },
     {
-      "file": "post/261129_a_little_bit_of_oxygen_is_all_we_need/index.md",
-      "score": 0.8056
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.8102
     }
   ],
   "post/261031_too_rusty.md": [
@@ -975,8 +975,8 @@
       "score": 0.8119
     },
     {
-      "file": "post/260924_cant_help_hating_fml.md",
-      "score": 0.8025
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.8052
     }
   ],
   "post/261117_knock_on_wood.md": [
@@ -1047,6 +1047,20 @@
     {
       "file": "post/260916_how_toilet_shapes_me.md",
       "score": 0.8575
+    }
+  ],
+  "post/261207_i_cant_keep_my_eyes_of_your_face.md": [
+    {
+      "file": "post/261105_come_on_just_let_me.md",
+      "score": 0.8227
+    },
+    {
+      "file": "post/261011_untitled_pt_4.md",
+      "score": 0.8219
+    },
+    {
+      "file": "post/261103_cause_it_could_get_ugly_before_it_gets_beautiful.md",
+      "score": 0.8193
     }
   ],
   "post/261201_mornings_here.md": [
@@ -1125,12 +1139,12 @@
       "score": 0.8268
     },
     {
-      "file": "post/261011_untitled_pt_4.md",
-      "score": 0.7983
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.811
     },
     {
-      "file": "post/261011_balance.md",
-      "score": 0.7976
+      "file": "post/261011_untitled_pt_4.md",
+      "score": 0.7983
     }
   ],
   "post/261101_impatient.md": [
@@ -1339,8 +1353,8 @@
       "score": 0.8263
     },
     {
-      "file": "post/261105_come_on_just_let_me.md",
-      "score": 0.818
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.8193
     }
   ],
   "post/261022_the_threshold.md": [
@@ -1419,12 +1433,12 @@
       "score": 0.8329
     },
     {
-      "file": "post/261201_mornings_here.md",
-      "score": 0.8103
+      "file": "post/261207_i_cant_keep_my_eyes_of_your_face.md",
+      "score": 0.8112
     },
     {
-      "file": "post/261101_impatient.md",
-      "score": 0.8097
+      "file": "post/261201_mornings_here.md",
+      "score": 0.8103
     }
   ]
 }
