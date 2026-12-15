@@ -1,5 +1,5 @@
 ---
-date: 2026-12-13T17:50:40+08:00
+date: 2026-12-15T17:50:40+08:00
 draft: false
 title: 生前葬 ⑪
 description: " "
